@@ -50,7 +50,7 @@
     }
   ],
   "engines": {
-    "vscode": "^1.148.0"
+    "vscode": "^1.151.0"
   },
   "contributes": {
     "themes": [
