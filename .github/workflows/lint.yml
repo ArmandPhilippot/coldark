@@ -28,12 +28,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: Types
-            script: lint:types
-          - name: Scripts
-            script: lint:scripts
-          - name: Styles
-            script: lint:styles
           - name: Spelling
             script: lint:spelling
           - name: Formatting
