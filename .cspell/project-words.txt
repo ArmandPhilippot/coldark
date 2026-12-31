@@ -5,6 +5,7 @@ cpio
 dircolors
 dtterm
 dvtm
+esbuild
 eslintcache
 Eterm
 flac
