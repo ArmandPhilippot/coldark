@@ -70,7 +70,7 @@ Coldark is available for:
 
 ## Acknowledgements
 
-Coldark is inspired by [base16](https://github.com/chriskempson/base16) and [Nord](https://github.com/arcticicestudio/nord) for color harmonization.
+Coldark is inspired by [base16](https://github.com/chriskempson/base16) and [Nord](https://github.com/nordtheme/nord) for color harmonization.
 
 ## License
 
