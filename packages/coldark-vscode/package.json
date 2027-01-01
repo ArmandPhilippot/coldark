@@ -26,10 +26,7 @@
     "url": "https://github.com/ArmandPhilippot/coldark/issues"
   },
   "engines": {
-    "vscode": "^1.45.0"
-  },
-  "scripts": {
-    "package": "pnpm dlx @vscode/vsce package --no-dependencies"
+    "vscode": "^1.151.1"
   },
   "displayName": "Coldark",
   "publisher": "armandphilippot",
@@ -68,5 +65,8 @@
         "path": "./themes/coldark-dark-color-theme.json"
       }
     ]
+  },
+  "scripts": {
+    "package": "pnpm dlx @vscode/vsce package --no-dependencies"
   }
 }

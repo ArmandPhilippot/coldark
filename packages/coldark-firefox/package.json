@@ -1,7 +1,7 @@
 {
   "name": "coldark-firefox",
   "displayName": "Coldark",
-  "description": "A blue-grey theme with light & dark versions.",
+  "description": "A theme in shades of blue-grey adapted for Firefox, available in two versions (dark and light).",
   "keywords": [
     "firefox",
     "grey",
@@ -29,7 +29,7 @@
     "url": "https://github.com/ArmandPhilippot/coldark/issues"
   },
   "devDependencies": {
-    "web-ext": "^9.3.0"
+    "web-ext": "^10.10.0"
   },
   "scripts": {
     "run": "web-ext run",
@@ -43,6 +43,6 @@
   },
   "dependencies": {
     "cross-var": "^1.1.0",
-    "dotenv-cli": "^11.0.0"
+    "dotenv-cli": "^11.1.0"
   }
 }

@@ -1,6 +1,11 @@
 packages:
+  - "."
   - "packages/*"
+allowBuilds:
+  "@vscode/vsce-sign": false
+  core-js: false
 # Wait until three days after release to install new versions of packages
 minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
   - "@arphi/*"
+minimumReleaseAgeExcludePrune: true
