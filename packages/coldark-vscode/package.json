@@ -1,10 +1,6 @@
 {
   "name": "coldark-vscode",
-  "displayName": "Coldark",
   "description": "A theme in shades of blue-grey adapted for Visual Studio Code, available in two versions (dark and light).",
-  "categories": [
-    "Themes"
-  ],
   "keywords": [
     "vscode",
     "theme",
@@ -15,7 +11,6 @@
   ],
   "version": "1.2.11",
   "license": "MIT",
-  "publisher": "armandphilippot",
   "author": {
     "name": "Armand Philippot",
     "email": "git@armand.philippot.eu",
@@ -30,6 +25,14 @@
   "bugs": {
     "url": "https://github.com/ArmandPhilippot/coldark/issues"
   },
+  "engines": {
+    "vscode": "^1.151.1"
+  },
+  "displayName": "Coldark",
+  "publisher": "armandphilippot",
+  "categories": [
+    "Themes"
+  ],
   "icon": "https://github.com/ArmandPhilippot/coldark/blob/main/packages/coldark-assets/logo.png",
   "markdown": "github",
   "badges": [
@@ -49,9 +52,6 @@
       "description": "Extension Rating"
     }
   ],
-  "engines": {
-    "vscode": "^1.151.1"
-  },
   "contributes": {
     "themes": [
       {
@@ -66,14 +66,7 @@
       }
     ]
   },
-  "devDependencies": {
-    "@vscode/vsce": "^4.1.1",
-    "cross-var": "^1.1.0",
-    "dotenv-cli": "^11.1.0",
-    "ovsx": "^1.5.0"
-  },
   "scripts": {
-    "package": "vsce package",
-    "publish": "dotenv -- cross-var \"vsce publish && ovsx publish -p %OVSX_TOKEN%\""
+    "package": "pnpm dlx @vscode/vsce package --no-dependencies"
   }
 }
