@@ -1,7 +1,7 @@
 {
   "name": "coldark",
   "description": "A blue-grey theme with light & dark versions.",
-  "version": "0.0.1",
+  "version": "1.2.0",
   "license": "MIT",
   "author": {
     "name": "Armand Philippot",
@@ -18,7 +18,7 @@
   },
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.30.3+sha512.c961d1e0a2d8e354ecaa5166b822516668b7f44cb5bd95122d590dd81922f606f5473b6d23ec4a5be05e7fcd18e8488d47d978bbe981872f1145d06e9a740017",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "ci:release": "changeset publish",
     "ci:version": "changeset version && pnpm install --no-frozen-lockfile",
@@ -30,13 +30,13 @@
     "prepare": "husky install"
   },
   "devDependencies": {
-    "@arphi/commitlint-config": "^1.0.7",
-    "@arphi/prettier-config": "^1.0.4",
-    "@changesets/cli": "^2.30.0",
-    "@commitlint/cli": "^20.4.3",
-    "cspell": "^9.7.0",
+    "@arphi/commitlint-config": "^1.0.12",
+    "@arphi/prettier-config": "^1.0.5",
+    "@changesets/cli": "^3.2.0",
+    "@commitlint/cli": "^21.3.0",
+    "cspell": "^10.7.0",
     "husky": "^9.1.7",
-    "lint-staged": "^16.3.2",
-    "prettier": "^3.8.1"
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3"
   }
 }

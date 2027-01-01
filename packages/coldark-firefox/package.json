@@ -28,15 +28,15 @@
   "bugs": {
     "url": "https://github.com/ArmandPhilippot/coldark/issues"
   },
-  "devDependencies": {
-    "web-ext": "^9.3.0"
-  },
   "scripts": {
     "build": "web-ext build --filename '{name}-firefox-{version}.zip'",
     "lint": "web-ext lint",
     "sign": "web-ext sign --channel listed",
     "signTest": "web-ext sign --channel=unlisted",
     "test": "web-ext run"
+  },
+  "devDependencies": {
+    "web-ext": "^10.10.0"
   },
   "webExt": {
     "ignoreFiles": []
