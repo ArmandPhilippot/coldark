@@ -1,3 +1,4 @@
+astrojs
 atrule
 coldark
 colorschemes
@@ -26,6 +27,7 @@ Poldark
 prereq
 rmvb
 rxvt
+satteri
 seti
 Stackframe
 svgz

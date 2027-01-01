@@ -11,7 +11,6 @@ export default defineConfig({
       title: "Coldark",
       description:
         "Documentation for the Coldark theme, its palettes, its variants, and its ports.",
-      tagline: "A blue-grey theme with light and dark variants.",
       logo: {
         src: "./src/assets/coldark-logo.svg",
         alt: "Coldark logo",
@@ -44,7 +43,7 @@ export default defineConfig({
         { label: "Colors", slug: "colors" },
         {
           label: "Ports",
-          autogenerate: { directory: "ports" },
+          items: [{ autogenerate: { directory: "ports" } }],
         },
       ],
     }),
