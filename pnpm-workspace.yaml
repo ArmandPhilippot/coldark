@@ -1,11 +1,17 @@
 packages:
   - "."
   - "packages/*"
+  - "website"
 allowBuilds:
   "@vscode/vsce-sign": false
   core-js: false
-# Wait until three days after release to install new versions of packages
+  esbuild: false
+  sharp: false
 minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
   - "@arphi/*"
 minimumReleaseAgeExcludePrune: true
+overrides:
+  # Remove once Starlight depends on @astrojs/markdown-satteri ^0.5
+  # https://github.com/withastro/starlight/issues/4487
+  "@astrojs/starlight>@astrojs/markdown-satteri": "^0.5.1"
