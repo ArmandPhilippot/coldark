@@ -21,13 +21,13 @@ concurrency:
 
 jobs:
   lint:
-    name: ${{ matrix.name }}
+    name: ${{ matrix.task.name }}
     timeout-minutes: 15
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        include:
+        task:
           - name: Spelling
             script: lint:spelling
           - name: Formatting
@@ -44,4 +44,4 @@ jobs:
           cache: true
 
       - name: Lint
-        run: pnpm run ${{ matrix.script }}
+        run: pnpm run ${{ matrix.task.script }}
